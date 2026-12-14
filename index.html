@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#3a0f18;--deep:#2a0a11;--panel:#4c1722;--sky:#e8c26a;--ink:#fbf3ea;--soft:#dcc4bd;--pink:#e8c26a;--line:#5f2430}
+:root{color-scheme:dark;--bg:#3a0f18;--deep:#2a0a11;--panel:#4c1722;--sky:#9cc3dd;--ink:#fbf3ea;--soft:#dcc4bd;--pink:#e8c26a;--line:#5f2430}
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
@@ -129,7 +129,7 @@ nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inlin
 @media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
 
 /* contact */
-.contact{background:var(--sky);color:#3a0f18}
+.contact{background:var(--pink);color:#3a0f18}
 .contact h2{color:#3a0f18;max-width:16ch}
 .contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
 .contact p{color:#451520}
@@ -173,7 +173,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <defs>
         <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a0f18"/><stop offset="1" stop-color="#6b2232"/></linearGradient>
         <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8c26a"/><stop offset="1" stop-color="#f5dc9a"/></linearGradient>
-        <linearGradient id="road" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fbf3ea"/><stop offset="1" stop-color="#e8c26a"/></linearGradient>
+        <linearGradient id="road" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#fbf3ea"/><stop offset="1" stop-color="#9cc3dd"/></linearGradient>
         <clipPath id="frame"><rect width="640" height="470" rx="28"/></clipPath>
       </defs>
       <g clip-path="url(#frame)">
@@ -188,9 +188,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <path d="M150 470 C200 430 340 430 300 392 S170 350 260 322 S420 300 380 272 S300 244 410 224 L470 206" fill="none" stroke="url(#road)" stroke-width="10" stroke-linecap="round" opacity=".95"/>
         <path d="M150 470 C200 430 340 430 300 392 S170 350 260 322 S420 300 380 272 S300 244 410 224 L470 206" fill="none" stroke="#3a0f18" stroke-width="1.5" stroke-dasharray="8 10" opacity=".6"/>
         <g font-family="Hanken Grotesk, system-ui, sans-serif" font-size="14" font-weight="600">
-          <g transform="translate(316 404)"><rect x="-1.5" y="-40" width="3" height="40" fill="#f3e6d0"/><rect x="4" y="-46" width="150" height="38" rx="7" fill="#fbf3ea"/><path d="M4 -46 h150 v4 h-150z" fill="#e8c26a"/><text x="14" y="-29" fill="#3a0f18">2016 · Texas A&amp;M</text><text x="14" y="-14" fill="#7a4a3f" font-weight="400" font-size="12">Computer Engineering</text></g>
-          <g transform="translate(232 330)"><rect x="-1.5" y="-40" width="3" height="40" fill="#f3e6d0"/><rect x="-164" y="-46" width="160" height="38" rx="7" fill="#fbf3ea"/><path d="M-164 -46 h160 v4 h-160z" fill="#e8c26a"/><text x="-154" y="-29" fill="#3a0f18">2020 · Frogslayer</text><text x="-154" y="-14" fill="#7a4a3f" font-weight="400" font-size="12">First developer role</text></g>
-          <g transform="translate(392 276)"><rect x="-1.5" y="-40" width="3" height="40" fill="#f3e6d0"/><rect x="4" y="-46" width="168" height="38" rx="7" fill="#fbf3ea"/><path d="M4 -46 h168 v4 h-168z" fill="#e8c26a"/><text x="14" y="-29" fill="#3a0f18">2023 · Senior Developer</text><text x="14" y="-14" fill="#7a4a3f" font-weight="400" font-size="12">Training lead, tech lead</text></g>
+          <g transform="translate(316 404)"><rect x="-1.5" y="-40" width="3" height="40" fill="#f3e6d0"/><rect x="4" y="-46" width="150" height="38" rx="7" fill="#fbf3ea"/><path d="M4 -46 h150 v4 h-150z" fill="#9cc3dd"/><text x="14" y="-29" fill="#3a0f18">2016 · Texas A&amp;M</text><text x="14" y="-14" fill="#7a4a3f" font-weight="400" font-size="12">Computer Engineering</text></g>
+          <g transform="translate(232 330)"><rect x="-1.5" y="-40" width="3" height="40" fill="#f3e6d0"/><rect x="-164" y="-46" width="160" height="38" rx="7" fill="#fbf3ea"/><path d="M-164 -46 h160 v4 h-160z" fill="#9cc3dd"/><text x="-154" y="-29" fill="#3a0f18">2020 · Frogslayer</text><text x="-154" y="-14" fill="#7a4a3f" font-weight="400" font-size="12">First developer role</text></g>
+          <g transform="translate(392 276)"><rect x="-1.5" y="-40" width="3" height="40" fill="#f3e6d0"/><rect x="4" y="-46" width="168" height="38" rx="7" fill="#fbf3ea"/><path d="M4 -46 h168 v4 h-168z" fill="#9cc3dd"/><text x="14" y="-29" fill="#3a0f18">2023 · Senior Developer</text><text x="14" y="-14" fill="#7a4a3f" font-weight="400" font-size="12">Training lead, tech lead</text></g>
           <g transform="translate(440 214)"><rect x="-1.5" y="-44" width="3" height="44" fill="#f3e6d0"/><rect x="-172" y="-50" width="168" height="40" rx="7" fill="#e8c26a"/><text x="-162" y="-32" fill="#3a0f18">2025 · Manager</text><text x="-162" y="-17" fill="#3a0f18" font-weight="400" font-size="12">Leading developers today</text></g>
         </g>
         <g transform="translate(470 206)"><ellipse cx="0" cy="4" rx="16" ry="4" fill="#2a0a11" opacity=".5"/><circle r="9" fill="#e8c26a"/><circle r="4" fill="#fbf3ea"/></g>
@@ -216,19 +216,19 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     </div>
     <div class="hats">
       <div class="hat">
-        <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#4c1722"/><circle cx="17" cy="19" r="6" fill="#e8c26a"/><circle cx="31" cy="19" r="6" fill="#e8c26a"/><path d="M8 38c1-7 5-10 9-10s8 3 9 10M22 38c1-7 5-10 9-10s8 3 9 10" fill="none" stroke="#fbf3ea" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#4c1722"/><circle cx="17" cy="19" r="6" fill="#9cc3dd"/><circle cx="31" cy="19" r="6" fill="#e8c26a"/><path d="M8 38c1-7 5-10 9-10s8 3 9 10M22 38c1-7 5-10 9-10s8 3 9 10" fill="none" stroke="#fbf3ea" stroke-width="2.5" stroke-linecap="round"/></svg>
         <div><h3>Engineering manager</h3><p>I support and mentor developers as they grow into strong engineers and effective consultants.</p></div>
       </div>
       <div class="hat">
-        <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#4c1722"/><path d="M14 16 6 24l8 8M34 16l8 8-8 8" fill="none" stroke="#e8c26a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M27 12 21 36" stroke="#e8c26a" stroke-width="3" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#4c1722"/><path d="M14 16 6 24l8 8M34 16l8 8-8 8" fill="none" stroke="#9cc3dd" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M27 12 21 36" stroke="#e8c26a" stroke-width="3" stroke-linecap="round"/></svg>
         <div><h3>Technical lead</h3><p>I guide teams through design, implementation and delivery of products our clients are proud of.</p></div>
       </div>
       <div class="hat">
-        <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#4c1722"/><path d="M8 20 24 12l16 8-16 8z" fill="#e8c26a"/><path d="M14 24v8c3 3 7 4 10 4s7-1 10-4v-8" fill="none" stroke="#fbf3ea" stroke-width="2.5" stroke-linecap="round"/><path d="M40 20v10" stroke="#e8c26a" stroke-width="3" stroke-linecap="round"/></svg>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#4c1722"/><path d="M8 20 24 12l16 8-16 8z" fill="#9cc3dd"/><path d="M14 24v8c3 3 7 4 10 4s7-1 10-4v-8" fill="none" stroke="#fbf3ea" stroke-width="2.5" stroke-linecap="round"/><path d="M40 20v10" stroke="#e8c26a" stroke-width="3" stroke-linecap="round"/></svg>
         <div><h3>Training lead</h3><p>I onboard new developers, keep the training curriculum current and support the people who teach it.</p></div>
       </div>
       <div class="hat">
-        <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#4c1722"/><path d="M10 34h28" stroke="#fbf3ea" stroke-width="2.5" stroke-linecap="round"/><rect x="13" y="24" width="6" height="10" rx="2" fill="#e8c26a"/><rect x="21" y="18" width="6" height="16" rx="2" fill="#e8c26a"/><rect x="29" y="11" width="6" height="23" rx="2" fill="#e8c26a"/></svg>
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#4c1722"/><path d="M10 34h28" stroke="#fbf3ea" stroke-width="2.5" stroke-linecap="round"/><rect x="13" y="24" width="6" height="10" rx="2" fill="#9cc3dd"/><rect x="21" y="18" width="6" height="16" rx="2" fill="#9cc3dd"/><rect x="29" y="11" width="6" height="23" rx="2" fill="#e8c26a"/></svg>
         <div><h3>Consultant</h3><p>I partner with clients to explore the technology that moves their business forward.</p></div>
       </div>
     </div>
