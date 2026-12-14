@@ -1,0 +1,8 @@
+# GitHub Pages builds this site with Jekyll.
+# index.html has no front matter, so it is served exactly as written.
+# Each article lives in articles/<name>.md and uses _layouts/article.html.
+markdown: kramdown
+kramdown:
+  input: GFM
+exclude:
+  - README.md
