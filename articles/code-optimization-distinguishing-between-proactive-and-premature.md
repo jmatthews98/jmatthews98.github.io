@@ -38,3 +38,5 @@ But how do you know when you should be proactive in code optimization or if it�
 3. **Do I understand the plan of attack? Have I communicated the plan to the team and client?**
 
    Let’s say that the dataset is highly complicated, reasonable attention has been paid to optimizing the code, and the business needs won’t change for some time. You understand the needs of the business, and you understand what approach is being taken. In that case, you should be able to communicate to the client if the system’s performance will meet their needs now, and how much work, if any, will need to be done to meet their needs in the future.
+
+Considering all of this, there is a time and a place for optimizing code. Even if it feels premature or the time to do it is not right now, code optimization should be a relevant concern and top of mind before the performance of the system becomes business-critical.
