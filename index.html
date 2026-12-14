@@ -1,523 +1,363 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <title>Justin Matthews</title>
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="robots" content="all,follow">
-    <!-- Bootstrap CSS-->
-    <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
-    <!-- Font Awesome CSS-->
-    <link rel="stylesheet" href="vendor/font-awesome/css/font-awesome.min.css">
-    <!-- Google fonts - Roboto + Roboto Slab-->
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto+Slab:400,700%7CRoboto:400,700,300">
-    <!-- owl carousel-->
-    <link rel="stylesheet" href="vendor/owl.carousel/assets/owl.carousel.css">
-    <link rel="stylesheet" href="vendor/owl.carousel/assets/owl.theme.default.css">
-    <!-- animate.css-->
-    <link rel="stylesheet" href="vendor/animate.css/animate.css">
-    <!-- theme stylesheet-->
-    <link rel="stylesheet" href="css/style.default.css" id="theme-stylesheet">
-    <!-- Custom stylesheet - for your changes-->
-    <link rel="stylesheet" href="css/custom.css">
-    <!-- Leaflet CSS - For the map-->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.4.0/leaflet.css">
-    <!-- Favicon-->
-    <link rel="shortcut icon" href="img/favicon.png">
-    <!-- Tweaks for older IEs--><!--[if lt IE 9]>
-        <script src="https://oss.maxcdn.com/html5shiv/3.7.3/html5shiv.min.js"></script>
-        <script src="https://oss.maxcdn.com/respond/1.4.2/respond.min.js"></script><![endif]-->
-  </head>
-  <body>
-    <!-- Reference item-->
-    <!-- navbar-->
-    <header class="header">
-      <nav class="navbar navbar-expand-lg fixed-top">
-        <div class="container"><a href="#intro" class="navbar-brand scrollTo">Justin Matthews</a>
-          <button type="button" data-toggle="collapse" data-target="#navbarcollapse" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler navbar-toggler-right"><span class="fa fa-bars"></span></button>
-          <div id="navbarcollapse" class="collapse navbar-collapse">
-            <ul class="navbar-nav ml-auto">
-              <li class="nav-item"><a href="#intro" class="nav-link link-scroll">Intro</a></li>
-              <li class="nav-item"><a href="#about" class="nav-link link-scroll">About</a></li>
-              <!-- <li class="nav-item"><a href="#services" class="nav-link link-scroll">Services</a></li> -->
-              <!-- <li class="nav-item"><a href="#testimonials" class="nav-link link-scroll">Testimonials</a></li> -->
-              <li class="nav-item"><a href="#references" class="nav-link link-scroll">Projects</a></li>
-              <!-- <li class="nav-item"><a href="#customers" class="nav-link link-scroll">Clients</a></li> -->
-              <!-- <li class="nav-item"><a href="#contact" class="nav-link link-scroll">Contact</a></li> -->
-            </ul>
-          </div>
-        </div>
-      </nav>
-    </header>
-    <!-- Intro Image-->
-    <section id="intro" style="background: url(img/home.jpg) center center no-repeat; background-size: cover;" class="intro-section pb-2">
-      <div class="container text-center">
-        <div data-animate="fadeInDown" class="logo"><img src="img/logo-big.png" alt="logo" width="130"></div>
-        <h1 data-animate="fadeInDown" class="text-shadow mb-5">Justin Matthews</h1>
-        <p data-animate="slideInUp" class="h3 text-shadow text-400">I code and fix computers</p>
-      </div>
-    </section>
-    <!-- About-->
-    <section id="about" class="about-section">
-      <div class="container">
-        <header class="text-center">
-          <h2 data-animate="fadeInDown" class="title">About me</h2>
-        </header>
-        <div class="row">
-          <div data-animate="fadeInUp" class="col-lg-6">
-            <p>This past May I graduated from Texas A&M University with a Bachelor of Science in Computer Engineering. I currently work two part-time jobs as a software developer and a IT support technician while I take classes working towards earning a Master of Computer Science degree.</p>
-            <p>In my free time I am actively involved in the Fellowship Church College Ministry. I help mentor college men in all areas of their lives.</p>
-          </div>
-          <div data-animate="fadeInUp" class="col-lg-6">
-            <div class="skill-item">
-              <div class="progress-title">Python</div>
-              <div class="progress">
-                <div role="progressbar" style="width: 80%" aria-valuenow="0" aria-valuemin="60" aria-valuemax="100" class="progress-bar progress-bar-skill1"></div>
-              </div>
-            </div>
-            <div class="skill-item">
-              <div class="progress-title">JavaScript</div>
-              <div class="progress">
-                <div role="progressbar" style="width: 70%" aria-valuenow="70" aria-valuemin="60" aria-valuemax="100" class="progress-bar progress-bar-skill2"></div>
-              </div>
-            </div>
-            <div class="skill-item">
-              <div class="progress-title">HTML</div>
-              <div class="progress">
-                <div role="progressbar" style="width: 70%" aria-valuenow="0" aria-valuemin="60" aria-valuemax="100" class="progress-bar progress-bar-skill3"></div>
-              </div>
-            </div>
-            <div class="skill-item">
-              <div class="progress-title">C++</div>
-              <div class="progress">
-                <div role="progressbar" style="width: 60%" aria-valuenow="90" aria-valuemin="60" aria-valuemax="100" class="progress-bar progress-bar-skill4"></div>
-              </div>
-            </div>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Justin Matthews</title>
+<meta name="description" content="Justin Matthews, Software Development Manager at Frogslayer in College Station, Texas.">
+<meta property="og:title" content="Justin Matthews">
+<meta property="og:description" content="Software Development Manager at Frogslayer in College Station, Texas.">
+<meta property="og:url" content="https://justinmatthews.net/">
+<meta name="theme-color" content="#0a2540">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a2540'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='26' font-weight='700' fill='%238fd3ff' text-anchor='middle'%3EJM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0a2540;--deep:#071b30;--panel:#0f2f50;--sky:#8fd3ff;--ink:#ffffff;--soft:#b9cde0;--pink:#ff5c8a;--line:#1f4468}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+a{color:var(--sky);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:6px}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,h3{margin:0;line-height:1.05;font-weight:300;color:var(--ink)}
+h2{font-size:clamp(32px,4.4vw,52px);margin-bottom:28px}
+h3{font-size:21px;font-weight:600;line-height:1.25}
+p{margin:0 0 16px;max-width:66ch}
+.muted{color:var(--soft)}
 
-          </div>
-          <div data-animate="fadeInUp" class="col-sm-6 mx-auto mt-5"><img src="img/about.jpg" alt="This is me - IT worker" class="image rounded-circle img-fluid"></div>
-        </div>
-      </div>
-    </section>
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:rgba(10,37,64,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px)}
+.mark{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:600;font-size:18px;margin-right:auto;white-space:nowrap}
+.mark span{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--pink);color:var(--bg);font-weight:700;font-size:15px}
+.links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.links a{flex:none;color:var(--soft);text-decoration:none;padding:10px 12px;border-radius:8px;font-size:15px}
+.links a:hover{color:var(--ink);background:var(--panel)}
+@media(max-width:720px){.links a.opt{display:none}}
 
-    <!-- Service-->
-    <!--
-    <section id="services" class="bg-gradient services-section">
-      <div class="container">
-        <header class="text-center">
-          <h2 data-animate="fadeInDown" class="title">Services</h2>
-        </header>
-        <div class="row services text-center">
-          <div data-animate="fadeInUp" class="col-lg-4">
-            <div class="icon"><i class="fa fa-search"></i></div>
-            <h3 class="heading mb-3 text-400">Consulting</h3>
-            <p class="text-left description">On on produce colonel pointed. Just four sold need over how any. In to september suspicion determine he prevailed admitting. On adapted an as affixed limited on. Giving cousin warmly things no spring mr be abroad. Relation breeding be as repeated strictly followed margaret. One gravity son brought shyness waiting regular led ham.</p>
-          </div>
-          <div data-animate="fadeInUp" class="col-lg-4">
-            <div class="icon"><i class="fa fa-html5"></i></div>
-            <h3 class="heading mb-3 text-400">HTML coding</h3>
-            <p class="text-left description">Manor we shall merit by chief wound no or would. Oh towards between subject passage sending mention or it. Sight happy do burst fruit to woody begin at. Assurance perpetual he in oh determine as.</p>
-          </div>
-          <div data-animate="fadeInUp" class="col-lg-4">
-            <div class="icon"><i class="fa fa-tachometer"></i></div>
-            <h3 class="heading mb-3 text-400">PHP webdelopment</h3>
-            <p class="text-left description">Rooms oh fully taken by worse do. Points afraid but may end law lasted. Was out laughter raptures returned outweigh. Luckily cheered colonel me do we attacks on highest enabled. Tried law yet style child. Bore of true of no be deal.</p>
-          </div>
-        </div>
-        <hr data-animate="fadeInUp">
-        <div data-animate="fadeInUp" class="text-center">
-          <p class="lead">Would you like to know more or just discuss something?</p>
-          <p><a href="#contact" class="btn btn-outline-light link-scroll">Contact me</a></p>
-        </div>
-      </div>
-    </section>
- -->
+/* hero */
+.hero{padding-bottom:0;position:relative}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(52px,8vw,104px);letter-spacing:-.02em;margin-bottom:18px}
+.role{font-size:clamp(19px,2vw,23px);color:var(--sky);margin-bottom:18px}
+.lede{font-size:clamp(17px,1.6vw,19px);color:var(--soft)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.p{background:var(--pink);color:#0a2540}
+.btn.s{border:1.5px solid var(--sky);color:var(--sky)}
+.btn:hover{filter:brightness(1.08)}
+.art{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.art{margin-top:8px}}
 
-    <!-- Testimonials-->
-    <!--
-    <section id="testimonials" class="testimonials-section bg-gray">
-      <div class="container">
-        <header class="text-center mb-2">
-          <h2 data-animate="fadeInUp" class="title">My customers said<br><span>about me</span></h2>
-          <p data-animate="fadeInUp" class="lead">I am always glad to hear that my customers leave satisfied. Some of them shared with you their insights on our cooperation.</p>
-        </header>
-        <ul data-animate="fadeInUp" class="owl-carousel owl-theme testimonials equalize-height">
-          <li class="item">
-            <div class="testimonial full-height">
-              <div class="text">
-                <p>One morning, when Gregor Samsa woke from troubled dreams, he found himself transformed in his bed into a horrible vermin. He lay on his armour-like back, and if he lifted his head a little he could see his brown belly, slightly domed and divided by arches into stiff sections.</p>
-              </div>
-              <div class="bottom">
-                <div class="icon"><i class="fa fa-quote-left"></i></div>
-                <div class="name-picture"><img alt="" src="img/person-1.jpg">
-                  <h5>John McIntyre</h5>
-                  <p>CEO, TransTech</p>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li class="item">
-            <div class="testimonial full-height">
-              <div class="text">
-                <p>The bedding was hardly able to cover it and seemed ready to slide off any moment. His many legs, pitifully thin compared with the size of the rest of him, waved about helplessly as he looked. &quot;What is happened to me? &quot; he thought. It was not a dream.</p>
-              </div>
-              <div class="bottom">
-                <div class="icon"><i class="fa fa-quote-left"></i></div>
-                <div class="name-picture"><img alt="" src="img/person-2.jpg">
-                  <h5>John McIntyre</h5>
-                  <p>CEO, TransTech</p>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li class="item">
-            <div class="testimonial full-height">
-              <div class="text">
-                <p>His room, a proper human room although a little too small, lay peacefully between its four familiar walls. A collection of textile samples lay spread out on the table - Samsa was a travelling salesman - and above it there hung a picture that he had recently cut out of an illustrated magazine and housed in a nice, gilded frame.</p>
-              </div>
-              <div class="bottom">
-                <div class="icon"><i class="fa fa-quote-left"></i></div>
-                <div class="name-picture"><img alt="" src="img/person-3.jpg">
-                  <h5>John McIntyre</h5>
-                  <p>CEO, TransTech</p>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li class="item">
-            <div class="testimonial full-height">
-              <div class="text">
-                <p>It showed a lady fitted out with a fur hat and fur boa who sat upright, raising a heavy fur muff that covered the whole of her lower arm towards the viewer. Gregor then turned to look out the window at the dull weather. Drops of rain could be heard hitting the pane, which made him feel quite sad.</p>
-              </div>
-              <div class="bottom">
-                <div class="icon"><i class="fa fa-quote-left"></i></div>
-                <div class="name-picture"><img alt="" src="img/person-4.jpg">
-                  <h5>John McIntyre</h5>
-                  <p>CEO, TransTech</p>
-                </div>
-              </div>
-            </div>
-          </li>
-          <li class="item">
-            <div class="testimonial full-height">
-              <div class="text">
-                <p>It showed a lady fitted out with a fur hat and fur boa who sat upright, raising a heavy fur muff that covered the whole of her lower arm towards the viewer. Gregor then turned to look out the window at the dull weather. Drops of rain could be heard hitting the pane, which made him feel quite sad. Gregor then turned to look out the window at the dull weather. Drops of rain could be heard hitting the pane, which made him feel quite sad.</p>
-              </div>
-              <div class="bottom">
-                <div class="icon"><i class="fa fa-quote-left"></i></div>
-                <div class="name-picture"><img alt="" src="img/person-4.jpg">
-                  <h5>John McIntyre</h5>
-                  <p>CEO, TransTech</p>
-                </div>
-              </div>
-            </div>
-          </li>
+/* stats strip */
+.strip{background:var(--deep);border-block:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+.stat b{display:block;font-size:clamp(34px,4vw,48px);font-weight:300;line-height:1;color:var(--ink)}
+.stat b em{font-style:normal;color:var(--pink)}
+.stat span{color:var(--soft);font-size:15px}
+@media(max-width:700px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px)}
+.big{font-size:clamp(22px,2.4vw,28px);line-height:1.35;font-weight:300}
+.hats{display:grid;gap:14px}
+.hat{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;padding:18px 0;border-top:1px solid var(--line)}
+.hat svg{width:48px;height:48px}
+.hat p{margin:4px 0 0;color:var(--soft);font-size:16px}
+@media(max-width:820px){.about{grid-template-columns:minmax(0,1fr)}}
+
+/* experience */
+.exp{background:var(--deep)}
+.axis{display:grid;grid-template-columns:200px minmax(0,1fr);gap:0 24px;margin-bottom:40px}
+.axis .yrs{grid-column:2;display:flex;justify-content:space-between;color:var(--soft);font-size:13px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.row{display:contents}
+.row .lab{font-size:15px;padding:10px 0;color:var(--soft)}
+.row .lab b{color:var(--ink);font-weight:600;display:block}
+.track{position:relative;height:100%;min-height:52px;border-bottom:1px dashed var(--line)}
+.bar{position:absolute;top:50%;transform:translateY(-50%);height:16px;border-radius:8px;background:var(--sky)}
+.bar.now{background:var(--pink)}
+@media(max-width:640px){.axis{grid-template-columns:minmax(0,1fr)}.axis .yrs{grid-column:1}.row .lab{padding-bottom:0}.track{min-height:30px}}
+.jobs{display:grid;gap:0}
+.job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:28px 0;border-top:1px solid var(--line)}
+.job .when{color:var(--sky);font-size:15px}
+.job ul{margin:10px 0 0;padding-left:20px;color:var(--soft)}
+.job li{margin-bottom:6px}
+.job .org{color:var(--soft);font-size:15px;margin-top:2px}
+@media(max-width:640px){.job{grid-template-columns:minmax(0,1fr);gap:6px}}
+
+/* recognition */
+.rec{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.awards{list-style:none;margin:0;padding:0}
+.awards li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line);align-items:baseline}
+.awards .y{font-size:30px;font-weight:300;line-height:1;color:var(--sky)}
+.awards b{display:block;font-weight:600;font-size:18px}
+.awards span{color:var(--soft);font-size:15px}
+.awards li.top .y{color:var(--pink)}
+blockquote{margin:0;background:var(--pink);color:#0a2540;border-radius:20px;padding:clamp(24px,3vw,36px);position:sticky;top:88px}
+blockquote p{font-size:clamp(24px,2.6vw,32px);line-height:1.25;font-weight:400;margin:0 0 18px;max-width:none}
+blockquote footer{background:none;color:#0a2540;font-size:15px;padding:0}
+blockquote svg{width:40px;height:32px;display:block;margin-bottom:14px}
+@media(max-width:820px){.rec{grid-template-columns:minmax(0,1fr)}blockquote{position:static}}
+@media(max-width:480px){.awards li{grid-template-columns:72px minmax(0,1fr)}.awards .y{font-size:24px}}
+
+/* writing */
+.posts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.post{background:var(--panel);border-radius:16px;padding:26px;display:flex;flex-direction:column;gap:14px;min-height:150px}
+.post .tag{color:var(--sky);font-size:14px}
+.post h3{font-size:23px;font-weight:500}
+.post p{color:var(--soft);font-size:16px;margin:0}
+.post .go{margin-top:auto;color:var(--pink);font-weight:600;font-size:15px}
+@media(max-width:700px){.posts{grid-template-columns:minmax(0,1fr)}}
+
+/* skills */
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,4vw,48px)}
+.cols h3{margin-bottom:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:7px 14px;font-size:15px}
+.chips span.k{border-color:var(--pink);color:var(--ink)}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:12px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:12px}
+.list li small{color:var(--soft);font-size:14px;text-align:right}
+@media(max-width:900px){.cols{grid-template-columns:minmax(0,1fr)}}
+
+/* contact */
+.contact{background:var(--sky);color:#0a2540}
+.contact h2{color:#0a2540;max-width:16ch}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px;align-items:end}
+.contact p{color:#14365a}
+.contact .btn.p{background:#0a2540;color:#fff}
+.contact .btn.s{border-color:#0a2540;color:#0a2540}
+@media(max-width:760px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{background:var(--deep);color:var(--soft);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+.note{font-size:13px;color:var(--soft);margin-top:14px}
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="mark" href="#top"><span>JM</span>Justin Matthews</a>
+    <div class="links">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a class="opt" href="#recognition">Recognition</a>
+      <a href="#writing">Writing</a>
+      <a class="opt" href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Justin Matthews</h1>
+      <div class="role">Software Development Manager at Frogslayer</div>
+      <p class="lede">I lead teams that build software our clients are proud of. Most of my day is about people: mentoring developers, guiding technical design, and helping new colleagues find their footing.</p>
+      <div class="cta">
+        <a class="btn p" href="https://www.linkedin.com/in/jam20">Connect on LinkedIn</a>
+        <a class="btn s" href="#writing">Read my writing</a>
+      </div>
+    </div>
+
+    <svg class="art" viewBox="0 0 640 470" role="img" aria-label="An illustrated path winding up through Texas hills at dusk, with signposts for Texas A&amp;M in 2016, Frogslayer in 2020, Senior Developer in 2023 and Manager in 2025">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a2540"/><stop offset="1" stop-color="#1e5a86"/></linearGradient>
+        <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff5c8a"/><stop offset="1" stop-color="#ffb0a0"/></linearGradient>
+        <linearGradient id="road" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#8fd3ff"/></linearGradient>
+        <clipPath id="frame"><rect width="640" height="470" rx="28"/></clipPath>
+      </defs>
+      <g clip-path="url(#frame)">
+        <rect width="640" height="470" fill="url(#sky)"/>
+        <g fill="#fff" opacity=".8"><circle cx="60" cy="52" r="1.6"/><circle cx="140" cy="96" r="1.2"/><circle cx="220" cy="38" r="1.8"/><circle cx="330" cy="70" r="1.2"/><circle cx="410" cy="30" r="1.5"/><circle cx="590" cy="60" r="1.3"/><circle cx="560" cy="120" r="1"/><circle cx="270" cy="128" r="1"/></g>
+        <circle cx="488" cy="150" r="58" fill="url(#glow)"/>
+        <circle cx="488" cy="150" r="80" fill="#ff5c8a" opacity=".12"/>
+        <path d="M0 250 C90 205 170 228 250 210 S410 180 470 200 S600 190 640 205 V470 H0Z" fill="#2f6f9c"/>
+        <path d="M0 300 C80 262 180 282 270 262 S440 240 520 262 S610 250 640 256 V470 H0Z" fill="#1d4f78"/>
+        <path d="M0 360 C110 318 200 340 300 318 S470 300 560 318 L640 326 V470 H0Z" fill="#123c62"/>
+        <path d="M0 420 C120 392 240 404 340 388 S540 380 640 392 V470 H0Z" fill="#0b2c4b"/>
+        <path d="M150 470 C200 430 340 430 300 392 S170 350 260 322 S420 300 380 272 S300 244 410 224 L470 206" fill="none" stroke="url(#road)" stroke-width="10" stroke-linecap="round" opacity=".95"/>
+        <path d="M150 470 C200 430 340 430 300 392 S170 350 260 322 S420 300 380 272 S300 244 410 224 L470 206" fill="none" stroke="#0a2540" stroke-width="1.5" stroke-dasharray="8 10" opacity=".6"/>
+        <g font-family="Hanken Grotesk, system-ui, sans-serif" font-size="14" font-weight="600">
+          <g transform="translate(316 404)"><rect x="-1.5" y="-40" width="3" height="40" fill="#e6f4ff"/><rect x="4" y="-46" width="150" height="38" rx="7" fill="#ffffff"/><path d="M4 -46 h150 v4 h-150z" fill="#8fd3ff"/><text x="14" y="-29" fill="#0a2540">2016 · Texas A&amp;M</text><text x="14" y="-14" fill="#3b5b7a" font-weight="400" font-size="12">Computer Engineering</text></g>
+          <g transform="translate(232 330)"><rect x="-1.5" y="-40" width="3" height="40" fill="#e6f4ff"/><rect x="-164" y="-46" width="160" height="38" rx="7" fill="#ffffff"/><path d="M-164 -46 h160 v4 h-160z" fill="#8fd3ff"/><text x="-154" y="-29" fill="#0a2540">2020 · Frogslayer</text><text x="-154" y="-14" fill="#3b5b7a" font-weight="400" font-size="12">First developer role</text></g>
+          <g transform="translate(392 276)"><rect x="-1.5" y="-40" width="3" height="40" fill="#e6f4ff"/><rect x="4" y="-46" width="168" height="38" rx="7" fill="#ffffff"/><path d="M4 -46 h168 v4 h-168z" fill="#8fd3ff"/><text x="14" y="-29" fill="#0a2540">2023 · Senior Developer</text><text x="14" y="-14" fill="#3b5b7a" font-weight="400" font-size="12">Training lead, tech lead</text></g>
+          <g transform="translate(440 214)"><rect x="-1.5" y="-44" width="3" height="44" fill="#e6f4ff"/><rect x="-172" y="-50" width="168" height="40" rx="7" fill="#ff5c8a"/><text x="-162" y="-32" fill="#0a2540">2025 · Manager</text><text x="-162" y="-17" fill="#0a2540" font-weight="400" font-size="12">Leading developers today</text></g>
+        </g>
+        <g transform="translate(470 206)"><ellipse cx="0" cy="4" rx="16" ry="4" fill="#071b30" opacity=".5"/><circle r="9" fill="#ff5c8a"/><circle r="4" fill="#fff"/></g>
+      </g>
+    </svg>
+  </div>
+</header>
+
+<section class="band strip" aria-label="Highlights">
+  <div class="wrap stats">
+    <div class="stat"><b>6<em>+</em></b><span>years building software at Frogslayer</span></div>
+    <div class="stat"><b>2023</b><span>Frogslayer of the Year</span></div>
+    <div class="stat"><b>5<em>×</em></b><span>Colleague Contributor of the Month</span></div>
+    <div class="stat"><b>2</b><span>Core Value Awards</span></div>
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About me</h2>
+      <p class="big">Working with people is the most rewarding part of my day. I want every developer on my team to grow, feel valued and do the best work of their career.</p>
+      <p class="muted">I studied Computer Engineering at Texas A&amp;M, graduating cum laude, and started at Frogslayer in College Station in 2020 writing automated tests. Since then I've led projects, led the training program for new developers, joined the hiring team and moved into engineering management. Frogslayer partners with mid-market companies in legal, financial services and healthcare to build software that changes how their business runs.</p>
+    </div>
+    <div class="hats">
+      <div class="hat">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#0f2f50"/><circle cx="17" cy="19" r="6" fill="#8fd3ff"/><circle cx="31" cy="19" r="6" fill="#ff5c8a"/><path d="M8 38c1-7 5-10 9-10s8 3 9 10M22 38c1-7 5-10 9-10s8 3 9 10" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/></svg>
+        <div><h3>Engineering manager</h3><p>I support and mentor developers as they grow into strong engineers and effective consultants.</p></div>
+      </div>
+      <div class="hat">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#0f2f50"/><path d="M14 16 6 24l8 8M34 16l8 8-8 8" fill="none" stroke="#8fd3ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M27 12 21 36" stroke="#ff5c8a" stroke-width="3" stroke-linecap="round"/></svg>
+        <div><h3>Technical lead</h3><p>I guide teams through design, implementation and delivery of products our clients are proud of.</p></div>
+      </div>
+      <div class="hat">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#0f2f50"/><path d="M8 20 24 12l16 8-16 8z" fill="#8fd3ff"/><path d="M14 24v8c3 3 7 4 10 4s7-1 10-4v-8" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><path d="M40 20v10" stroke="#ff5c8a" stroke-width="3" stroke-linecap="round"/></svg>
+        <div><h3>Training lead</h3><p>I onboard new developers, keep the training curriculum current and support the people who teach it.</p></div>
+      </div>
+      <div class="hat">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#0f2f50"/><path d="M10 34h28" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/><rect x="13" y="24" width="6" height="10" rx="2" fill="#8fd3ff"/><rect x="21" y="18" width="6" height="16" rx="2" fill="#8fd3ff"/><rect x="29" y="11" width="6" height="23" rx="2" fill="#ff5c8a"/></svg>
+        <div><h3>Consultant</h3><p>I partner with clients to explore the technology that moves their business forward.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band exp" id="experience">
+  <div class="wrap">
+    <h2>Experience</h2>
+    <div class="axis" id="axis" aria-label="Career timeline from 2018 to today"></div>
+    <div class="jobs" id="jobs"></div>
+  </div>
+</section>
+
+<section class="band" id="recognition">
+  <div class="wrap">
+    <h2>Recognition</h2>
+    <div class="rec">
+      <ul class="awards" id="awards"></ul>
+      <blockquote>
+        <svg viewBox="0 0 40 32" aria-hidden="true"><path d="M0 32V18C0 8 5 2 15 0l2 4c-6 2-9 6-9 12h8v16zm22 0V18c0-10 5-16 15-18l2 4c-6 2-9 6-9 12h8v16z" fill="#0a2540"/></svg>
+        <p>Justin has been awesome helping me get up to speed at Frogslayer!</p>
+        <footer>Ruben, in his October 2026 Colleague Contributor of the Month nomination</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="writing">
+  <div class="wrap">
+    <h2>Writing</h2>
+    <div class="posts" id="posts"></div>
+    <p class="note">Article links will go here once they're added.</p>
+  </div>
+</section>
+
+<section class="band exp" id="skills">
+  <div class="wrap">
+    <h2>Skills and credentials</h2>
+    <div class="cols">
+      <div>
+        <h3>Tools I've built with</h3>
+        <div class="chips" id="chips"></div>
+      </div>
+      <div>
+        <h3>Certifications</h3>
+        <ul class="list">
+          <li>Claude Code in Action <small>Anthropic</small></li>
+          <li>Claude with the Anthropic API <small>Anthropic</small></li>
+          <li>Introduction to Model Context Protocol <small>Anthropic</small></li>
+          <li>Introduction to agent skills <small>Anthropic</small></li>
         </ul>
       </div>
-    </section>
-  -->
-
-
-    <!-- Statistics-->
-    <!--
-    <section id="statistics" data-dir="up" style="background: url(&quot;img/parallax.jpg&quot;);" class="statistics-section text-white parallax parallax">
-      <div class="container">
-        <div class="row showcase text-center">
-          <div data-animate="fadeInUp" class="col-lg-3 col-md-6">
-            <div class="item">
-              <div class="icon"><i class="fa fa-align-justify"></i></div>
-              <h5 class="text-400 mt-4 text-uppercase"><span class="counter">120</span><br>Websites</h5>
-            </div>
-          </div>
-          <div data-animate="fadeInUp" class="col-lg-3 col-md-6">
-            <div class="item">
-              <div class="icon"><i class="fa fa-users"></i></div>
-              <h5 class="text-400 mt-4 text-uppercase"><span class="counter">50</span><br>Satisfied Clients</h5>
-            </div>
-          </div>
-          <div data-animate="fadeInUp" class="col-lg-3 col-md-6">
-            <div class="item">
-              <div class="icon"><i class="fa fa-copy"></i></div>
-              <h5 class="text-400 mt-4 text-uppercase"><span class="counter">320</span><br>Projects</h5>
-            </div>
-          </div>
-          <div data-animate="fadeInUp" class="col-lg-3 col-md-6">
-            <div class="item">
-              <div class="icon"><i class="fa fa-font"></i></div>
-              <h5 class="text-400 mt-4 text-uppercase"><span class="counter">333</span><br>Magazines and Brochures</h5>
-            </div>
-          </div>
-        </div>
+      <div>
+        <h3>Education</h3>
+        <ul class="list">
+          <li>BS, Computer Engineering <small>Texas A&amp;M, 2020</small></li>
+          <li>Graduate studies, Computer Science <small>Texas A&amp;M, 2020 to 2021</small></li>
+          <li>Honors graduate, cum laude <small>Texas A&amp;M</small></li>
+          <li>Dean's Honor Roll <small>Texas A&amp;M</small></li>
+                  </ul>
       </div>
-      <div class="dark-mask"></div>
-    </section>
- -->
+    </div>
+  </div>
+</section>
 
-    <!--
-    *** REFERENCES IMAGE ***
-    _________________________________________________________
-    -->
-    <section id="references">
-      <div class="container">
-        <div class="col-sm-12">
-          <div class="mb-5 text-center">
-            <h2 data-animate="fadeInUp" class="title">My Projects</h2>
-            <p data-animate="fadeInUp" class="lead">I'm working to put more projects on here to showcase</p>
-          </div>
-          <ul id="filter" data-animate="fadeInUp">
-            <li class="active"><a href="#" data-filter="all">All</a></li>
-            <li><a href="#" data-filter="python">Python</a></li>
-            <li><a href="#" data-filter="java">Java</a></li>
-            <li><a href="#" data-filter="cpp">C++</a></li>
-            <li><a href="#" data-filter="other">Other</a></li>
-          </ul>
-          <div id="detail">
-            <div class="row">
-              <div class="col-lg-10 mx-auto"><span class="close">×</span>
-                <div id="detail-slider" class="owl-carousel owl-theme"></div>
-                <div class="text-center">
-                  <h1 id="detail-title" class="title"></h1>
-                </div>
-                <div id="detail-content"></div>
-              </div>
-            </div>
-          </div>
-          <!-- Reference detail-->
-          <div id="references-masonry" data-animate="fadeInUp">
-            <div class="row">
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Let's talk about building great teams</h2>
+      <p>I'm always glad to connect with developers, managers and anyone thinking about how teams learn and grow.</p>
+    </div>
+    <div class="cta">
+      <a class="btn p" href="https://www.linkedin.com/in/jam20">Message me on LinkedIn</a>
+      <a class="btn s" href="#top">Back to top</a>
+    </div>
+  </div>
+</section>
 
-                  <div data-category="python" class="reference-item col-lg-3 col-md-6">
-                    <div class="reference"><a href="#"><img src="img/projects/SmartLot/thumbnail.png" alt="" class="img-fluid">
-                        <div class="overlay">
-                          <div class="inner">
-                            <h3 class="h4 reference-title">Smart Lot</h3>
-                            <p>Used a graphics library to develop a GUI displaying parking lot availability from a ML generated csv. </p>
-                          </div>
-                        </div></a>
-                      <div data-images="img/projects/SmartLot/1.png,img/projects/SmartLot/2.PNG,img/projects/SmartLot/3.mov" class="sr-only reference-description">
-                        <!-- <p>Projecting surrounded literature yet delightful alteration but bed men. Open are from long why cold. If must snug by upon sang loud left. As me do preference entreaties compliment motionless ye literature. Day behaviour explained law remainder. Produce can cousins account you pasture. Peculiar delicate an pleasant provided do perceive.</p>
-                        <p>Sitting mistake towards his few country ask. You delighted two rapturous six depending objection happiness something the. Off nay impossible dispatched partiality unaffected. Norland adapted put ham cordial. Ladies talked may shy basket narrow see. Him she distrusts questions sportsmen. Tolerably pretended neglected on my earnestly by. Sex scale sir style truth ought.</p> -->
-                        <!-- <p class="buttons text-center"><a href="javascript:void(0);" class="btn btn-outline-primary"><i class="fa fa-globe"></i> Visit website</a><a href="javascript:void(0);" class="btn btn-outline-primary"><i class="fa fa-download"></i> Download case study</a></p> -->
-                      </div>
-                    </div>
-                  </div>
+<footer class="band" style="padding-block:28px">
+  <div class="wrap"><span>© 2026 Justin Matthews</span><span>College Station, Texas</span></div>
+</footer>
 
-                  <div data-category="python" class="reference-item col-lg-3 col-md-6">
-                    <div class="reference"><a href="#"><img src="img/portfolio-2.png" alt="" class="img-fluid">
-                        <div class="overlay">
-                          <div class="inner">
-                            <h3 class="h4 reference-title">DnD Database</h3>
-                            <p>I made a GUI for a DnD database that is hosted on heroku</p>
-                          </div>
-                        </div></a>
-                      <div data-images="" class="sr-only reference-description">
-                        <p>Description</p>
-                        <p></p>
-                        <p class="buttons text-center"><a href="http://dnd.justinmatthews.net" class="btn btn-outline-primary"><i class="fa fa-glo be"></i> Visit website</a></p>
-                      </div>
-                    </div>
-                  </div>
+<script>
+{
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const START = 2018, END = 2027;
+  const pct = y => ((y - START) / (END - START) * 100).toFixed(2);
+  const jobs = [
+    {t:'Software Development Manager', o:'Frogslayer', when:'Aug 2025 to today', s:2025.6, e:2026.95, now:true,
+     d:['Support and mentor developers as they grow into strong engineers and effective consultants','Colleague Contributor of the Month, Oct 2026','2026 "Pull Together" Core Value Award']},
+    {t:'Senior Software Developer', o:'Frogslayer', when:'Jun 2023 to Aug 2025', s:2023.45, e:2025.6,
+     d:['Training lead: maintained the curriculum, ran onboarding and supported trainers','Engineering management: helped with resource allocation and developer management','Technical lead: guided developers in designing, building and delivering products','Hiring team: organized recruiting and took part in every stage of hiring','Frogslayer of the Year 2023','Colleague Contributor of the Month, Oct 2023 and Feb 2025']},
+    {t:'Associate Software Developer', o:'Frogslayer', when:'Jan 2021 to Jun 2023', s:2021.0, e:2023.45,
+     d:['Technical lead for consulting, design, breakdown, contract estimation and task planning','Onboarded and trained one full-time and three part-time developers','Built products on teams of one to four developers, across multiphase projects','Built an internal cross-platform automated testing framework','Colleague Contributor of the Month, Apr 2021 and Jul 2022']},
+    {t:'Junior Software Developer', o:'Frogslayer', when:'Aug 2020 to Jan 2021', s:2020.6, e:2021.0,
+     d:['Built automated tests with Selenium and Python','Tracked and reported product bugs in Jira']},
+    {t:'Student Technician', o:'Texas A&M College of Engineering IT', when:'Jun 2018 to Nov 2020', s:2018.45, e:2020.9,
+     d:['Supported professors, students and research labs, in person and remotely','Maintained domain security as a network administrator','Helped train about 10 new student technicians']}
+  ];
+  const yrs = []; for (let y = START; y <= END; y += 3) yrs.push(y);
+  document.getElementById('axis').innerHTML =
+    '<div class="yrs">' + yrs.map(y => '<span>' + y + '</span>').join('') + '</div>' +
+    jobs.map(j => '<div class="row"><div class="lab"><b>' + esc(j.t) + '</b>' + esc(j.o) + '</div><div class="track"><div class="bar' + (j.now ? ' now' : '') + '" style="left:' + pct(j.s) + '%;width:' + (pct(j.e) - pct(j.s)).toFixed(2) + '%"></div></div></div>').join('');
+  document.getElementById('jobs').innerHTML = jobs.map(j =>
+    '<article class="job"><div><div class="when">' + esc(j.when) + '</div></div><div><h3>' + esc(j.t) + '</h3><div class="org">' + esc(j.o) + '</div><ul>' + j.d.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></div></article>').join('');
 
-                  <!-- <div data-category="marketing" class="reference-item col-lg-3 col-md-6">
-                    <div class="reference"><a href="#"><img src="img/portfolio-3.jpg" alt="" class="img-fluid">
-                        <div class="overlay">
-                          <div class="inner">
-                            <h3 class="h4 reference-title">Project name 3</h3>
-                            <p>Short project description goes here...</p>
-                          </div>
-                        </div></a>
-                      <div data-images="img/main-slider1.jpg,img/main-slider2.jpg,img/main-slider3.jpg" class="sr-only reference-description">
-                        <p>Projecting surrounded literature yet delightful alteration but bed men. Open are from long why cold. If must snug by upon sang loud left. As me do preference entreaties compliment motionless ye literature. Day behaviour explained law remainder. Produce can cousins account you pasture. Peculiar delicate an pleasant provided do perceive.</p>
-                        <p>Sitting mistake towards his few country ask. You delighted two rapturous six depending objection happiness something the. Off nay impossible dispatched partiality unaffected. Norland adapted put ham cordial. Ladies talked may shy basket narrow see. Him she distrusts questions sportsmen. Tolerably pretended neglected on my earnestly by. Sex scale sir style truth ought.</p>
-                        <p class="buttons text-center"><a href="javascript:void(0);" class="btn btn-outline-primary"><i class="fa fa-globe"></i> Visit website</a><a href="javascript:void(0);" class="btn btn-outline-primary"><i class="fa fa-download"></i> Download case study</a></p>
-                      </div>
-                    </div>
-                  </div> -->
+  const awards = [
+    {y:2026, t:'"Pull Together" Core Value Award', n:'Frogslayer', top:1},
+    {y:2026, t:'Colleague Contributor of the Month', n:'October, as Software Development Manager'},
+    {y:2025, t:'"Take Ownership & Act" Core Value Award', n:'Frogslayer', top:1},
+    {y:2025, t:'Colleague Contributor of the Month', n:'February, as Senior Software Developer'},
+    {y:2023, t:'Frogslayer of the Year', n:'Frogslayer', top:1},
+    {y:2023, t:'Colleague Contributor of the Month', n:'October, as Senior Software Developer'},
+    {y:2022, t:'Colleague Contributor of the Month', n:'July, as Associate Software Developer'},
+    {y:2021, t:'Colleague Contributor of the Month', n:'April, as Associate Software Developer'}
+  ];
+  document.getElementById('awards').innerHTML = awards.map(a =>
+    '<li' + (a.top ? ' class="top"' : '') + '><div class="y">' + a.y + '</div><div><b>' + esc(a.t) + '</b><span>' + esc(a.n) + '</span></div></li>').join('');
 
-                  <!-- <div data-category="marketing" class="reference-item col-lg-3 col-md-6">
-                    <div class="reference"><a href="#"><img src="img/portfolio-4.jpg" alt="" class="img-fluid">
-                        <div class="overlay">
-                          <div class="inner">
-                            <h3 class="h4 reference-title">Project name 4</h3>
-                            <p>Short project description goes here...</p>
-                          </div>
-                        </div></a>
-                      <div data-images="img/main-slider1.jpg,img/main-slider2.jpg,img/main-slider3.jpg" class="sr-only reference-description">
-                        <p>Projecting surrounded literature yet delightful alteration but bed men. Open are from long why cold. If must snug by upon sang loud left. As me do preference entreaties compliment motionless ye literature. Day behaviour explained law remainder. Produce can cousins account you pasture. Peculiar delicate an pleasant provided do perceive.</p>
-                        <p>Sitting mistake towards his few country ask. You delighted two rapturous six depending objection happiness something the. Off nay impossible dispatched partiality unaffected. Norland adapted put ham cordial. Ladies talked may shy basket narrow see. Him she distrusts questions sportsmen. Tolerably pretended neglected on my earnestly by. Sex scale sir style truth ought.</p>
-                        <p class="buttons text-center"><a href="javascript:void(0);" class="btn btn-outline-primary"><i class="fa fa-globe"></i> Visit website</a><a href="javascript:void(0);" class="btn btn-outline-primary"><i class="fa fa-download"></i> Download case study</a></p>
-                      </div>
-                    </div>
-                  </div> -->
+  const posts = [
+    {tag:'Leadership', t:'First-Time Manager Experience: 3 Tips from a New Manager'},
+    {tag:'Architecture', t:'TL;DR: A Quick Run Down on Event Sourcing'},
+    {tag:'.NET', t:'Death to Xamarin: MAUI Rises from the Ashes'},
+    {tag:'Engineering', t:'Code Optimization: Distinguishing Between Proactive and Premature'}
+  ];
+  document.getElementById('posts').innerHTML = posts.map(p =>
+    '<article class="post"><div class="tag">' + esc(p.tag) + '</div><h3>' + esc(p.t) + '</h3></article>').join('');
 
-                  <!-- <div data-category="webdesign" class="reference-item col-lg-3 col-md-6">
-                    <div class="reference"><a href="#"><img src="img/portfolio-5.jpg" alt="" class="img-fluid">
-                        <div class="overlay">
-                          <div class="inner">
-                            <h3 class="h4 reference-title">Project name 5</h3>
-                            <p>Short project description goes here...</p>
-                          </div>
-                        </div></a>
-                      <div data-images="img/main-slider1.jpg,img/main-slider2.jpg,img/main-slider3.jpg" class="sr-only reference-description">
-                        <p>Projecting surrounded literature yet delightful alteration but bed men. Open are from long why cold. If must snug by upon sang loud left. As me do preference entreaties compliment motionless ye literature. Day behaviour explained law remainder. Produce can cousins account you pasture. Peculiar delicate an pleasant provided do perceive.</p>
-                        <p>Sitting mistake towards his few country ask. You delighted two rapturous six depending objection happiness something the. Off nay impossible dispatched partiality unaffected. Norland adapted put ham cordial. Ladies talked may shy basket narrow see. Him she distrusts questions sportsmen. Tolerably pretended neglected on my earnestly by. Sex scale sir style truth ought.</p>
-                        <p class="buttons text-center"><a href="javascript:void(0);" class="btn btn-outline-primary"><i class="fa fa-globe"></i> Visit website</a><a href="javascript:void(0);" class="btn btn-outline-primary"><i class="fa fa-download"></i> Download case study</a></p>
-                      </div>
-                    </div>
-                  </div> -->
-
-                  <!-- <div data-category="other" class="reference-item col-lg-3 col-md-6">
-                    <div class="reference"><a href="#"><img src="img/portfolio-6.jpg" alt="" class="img-fluid">
-                        <div class="overlay">
-                          <div class="inner">
-                            <h3 class="h4 reference-title">Project name 6</h3>
-                            <p>Short project description goes here...</p>
-                          </div>
-                        </div></a>
-                      <div data-images="img/main-slider1.jpg,img/main-slider2.jpg,img/main-slider3.jpg" class="sr-only reference-description">
-                        <p>Projecting surrounded literature yet delightful alteration but bed men. Open are from long why cold. If must snug by upon sang loud left. As me do preference entreaties compliment motionless ye literature. Day behaviour explained law remainder. Produce can cousins account you pasture. Peculiar delicate an pleasant provided do perceive.</p>
-                        <p>Sitting mistake towards his few country ask. You delighted two rapturous six depending objection happiness something the. Off nay impossible dispatched partiality unaffected. Norland adapted put ham cordial. Ladies talked may shy basket narrow see. Him she distrusts questions sportsmen. Tolerably pretended neglected on my earnestly by. Sex scale sir style truth ought.</p>
-                        <p class="buttons text-center"><a href="javascript:void(0);" class="btn btn-outline-primary"><i class="fa fa-globe"></i> Visit website</a><a href="javascript:void(0);" class="btn btn-outline-primary"><i class="fa fa-download"></i> Download case study</a></p>
-                      </div>
-                    </div>
-                  </div> -->
-
-                  <!-- <div data-category="seo" class="reference-item col-lg-3 col-md-6">
-                    <div class="reference"><a href="#"><img src="img/portfolio-7.jpg" alt="" class="img-fluid">
-                        <div class="overlay">
-                          <div class="inner">
-                            <h3 class="h4 reference-title">Project name</h3>
-                            <p>Short project description goes here...</p>
-                          </div>
-                        </div></a>
-                      <div data-images="img/main-slider1.jpg,img/main-slider2.jpg,img/main-slider3.jpg" class="sr-only reference-description">
-                        <p>Projecting surrounded literature yet delightful alteration but bed men. Open are from long why cold. If must snug by upon sang loud left. As me do preference entreaties compliment motionless ye literature. Day behaviour explained law remainder. Produce can cousins account you pasture. Peculiar delicate an pleasant provided do perceive.</p>
-                        <p>Sitting mistake towards his few country ask. You delighted two rapturous six depending objection happiness something the. Off nay impossible dispatched partiality unaffected. Norland adapted put ham cordial. Ladies talked may shy basket narrow see. Him she distrusts questions sportsmen. Tolerably pretended neglected on my earnestly by. Sex scale sir style truth ought.</p>
-                        <p class="buttons text-center"><a href="javascript:void(0);" class="btn btn-outline-primary"><i class="fa fa-globe"></i> Visit website</a><a href="javascript:void(0);" class="btn btn-outline-primary"><i class="fa fa-download"></i> Download case study</a></p>
-                      </div>
-                    </div>
-                  </div> -->
-
-                  <!-- <div data-category="webdesign" class="reference-item col-lg-3 col-md-6">
-                    <div class="reference"><a href="#"><img src="img/portfolio-8.jpg" alt="" class="img-fluid">
-                        <div class="overlay">
-                          <div class="inner">
-                            <h3 class="h4 reference-title">Project name</h3>
-                            <p>Short project description goes here...</p>
-                          </div>
-                        </div></a>
-                      <div data-images="img/main-slider1.jpg,img/main-slider2.jpg,img/main-slider3.jpg" class="sr-only reference-description">
-                        <p>Projecting surrounded literature yet delightful alteration but bed men. Open are from long why cold. If must snug by upon sang loud left. As me do preference entreaties compliment motionless ye literature. Day behaviour explained law remainder. Produce can cousins account you pasture. Peculiar delicate an pleasant provided do perceive.</p>
-                        <p>Sitting mistake towards his few country ask. You delighted two rapturous six depending objection happiness something the. Off nay impossible dispatched partiality unaffected. Norland adapted put ham cordial. Ladies talked may shy basket narrow see. Him she distrusts questions sportsmen. Tolerably pretended neglected on my earnestly by. Sex scale sir style truth ought.</p>
-                        <p class="buttons text-center"><a href="javascript:void(0);" class="btn btn-outline-primary"><i class="fa fa-globe"></i> Visit website</a><a href="javascript:void(0);" class="btn btn-outline-primary"><i class="fa fa-download"></i> Download case study</a></p>
-                      </div>
-                    </div>
-                  </div> -->
-
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- Customers-->
-    <!--
-    <section id="customers" class="customers-section bg-gray">
-      <div class="container">
-        <div class="col-md-12">
-          <div class="row align-items-center">
-            <div class="col-lg-2 col-md-4 col-sm-6">
-              <div class="customer"><img src="img/customers/logo-1.svg" title="brand logo" data-placement="bottom" data-toggle="tooltip" alt="" class="img-fluid d-block mx-auto"></div>
-            </div>
-            <div class="col-lg-2 col-md-4 col-sm-6">
-              <div class="customer"><img src="img/customers/logo-2.svg" title="brand logo" data-placement="bottom" data-toggle="tooltip" alt="" class="img-fluid d-block mx-auto"></div>
-            </div>
-            <div class="col-lg-2 col-md-4 col-sm-6">
-              <div class="customer"><img src="img/customers/logo-3.svg" title="brand logo" data-placement="bottom" data-toggle="tooltip" alt="" class="img-fluid d-block mx-auto"></div>
-            </div>
-            <div class="col-lg-2 col-md-4 col-sm-6">
-              <div class="customer"><img src="img/customers/logo-4.svg" title="brand logo" data-placement="bottom" data-toggle="tooltip" alt="" class="img-fluid d-block mx-auto"></div>
-            </div>
-            <div class="col-lg-2 col-md-4 col-sm-6">
-              <div class="customer"><img src="img/customers/logo-5.svg" title="brand logo" data-placement="bottom" data-toggle="tooltip" alt="" class="img-fluid d-block mx-auto"></div>
-            </div>
-            <div class="col-lg-2 col-md-4 col-sm-6">
-              <div class="customer"><img src="img/customers/logo-6.svg" title="brand logo" data-placement="bottom" data-toggle="tooltip" alt="" class="img-fluid d-block mx-auto"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-     -->
-
-    <!-- Contact-->
-    <!--
-    <section id="contact" data-animate="bounceIn" class="contact-section contact">
-      <div class="container">
-        <header class="text-center">
-          <h2 class="title">Contact me</h2>
-        </header>
-        <div class="row">
-          <div class="col-lg-8 mx-auto">
-            <form id="contact-form" method="post" action="">
-              <div class="messages"></div>
-              <div class="controls">
-                <div class="row">
-                  <div class="col-md-6">
-                    <input type="text" name="name" placeholder="Your firstname *" required="required" class="form-control">
-                  </div>
-                  <div class="col-md-6">
-                    <input type="text" name="surname" placeholder="Your lastname *" required="required" class="form-control">
-                  </div>
-                  <div class="col-md-6">
-                    <input type="text" name="email" placeholder="Your email *" required="required" class="form-control">
-                  </div>
-                  <div class="col-md-6">
-                    <input type="text" name="phone" placeholder="Your phone" class="form-control">
-                  </div>
-                  <div class="col-md-12">
-                    <textarea name="message" placeholder="Message for me *" rows="4" required="required" class="form-control"></textarea>
-                  </div>
-                  <div class="col-md-12 text-center">
-                    <button type="submit" class="btn btn-outline-primary">Send message</button>
-                  </div>
-                </div>
-              </div>
-            </form>
-          </div>
-        </div>
-      </div>
-    </section>
-    -->
-
-    <!-- Map-->
-    <div id="map"></div>
-    <footer class="main-footer">
-      <div class="container">
-        <div class="row">
-          <div class="col-md-6 text-center text-lg-left">
-            <p class="social"><a href="#" class="external facebook wow fadeInUp"><i class="fa fa-facebook"></i></a><a href="#" data-wow-delay="0.2s" class="external instagram wow fadeInUp"><i class="fa fa-instagram"></i></a><a href="#" data-wow-delay="0.4s" class="external gplus wow fadeInUp"><i class="fa fa-google-plus"></i></a><a href="#" data-wow-delay="0.6s" class="email wow fadeInUp"><i class="fa fa-envelope"></i></a></p>
-          </div>
-          <!-- /.6-->
-          <div class="col-md-6 text-center text-lg-right mt-4 mt-lg-0">
-            <p>© 2020 Justin Matthews. All rights reserved.</p>
-          </div>
-          <div class="col-12 mt-4">
-            <p class="template-bootstrapious">Template by <a href='https://bootstrapious.com/p/bootstrap-carousel'>Bootstrapious</a> & <a href="https://fity.cz/ostrava">Fity</a></p>
-            <!-- Please do not remove the backlink to us unless you support further theme's development at https://bootstrapious.com/donate. It is part of the license conditions. Thank you for understanding :)-->
-          </div>
-        </div>
-      </div>
-    </footer>
-    <!-- JavaScript files-->
-    <script src="vendor/jquery/jquery.min.js"></script>
-    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="vendor/jquery.cookie/jquery.cookie.js"> </script>
-    <script src="vendor/owl.carousel/owl.carousel.min.js"></script>
-    <script src="vendor/waypoints/lib/jquery.waypoints.min.js"></script>
-    <script src="vendor/jquery.counterup/jquery.counterup.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.4.0/leaflet.js"> </script>
-    <script src="js/front.js"></script>
-  </body>
+  const chips = [['C#',1],['Engineering management',1],['Technical leadership',1],['.NET',0],['Blazor',0],['.NET MAUI',0],['Xamarin',0],['Angular',0],['Node.js',0],['Go',0],['PostgreSQL',0],['GraphQL',0],['Python',0],['Selenium',0],['Appium',0],['Postman',0],['Jira',0]];
+  document.getElementById('chips').innerHTML = chips.map(c => '<span' + (c[1] ? ' class="k"' : '') + '>' + esc(c[0]) + '</span>').join('');
+}
+</script>
+</body>
 </html>
