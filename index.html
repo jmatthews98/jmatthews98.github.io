@@ -80,7 +80,11 @@ nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inlin
 .track{position:relative;height:100%;min-height:52px;border-bottom:1px dashed var(--line)}
 .bar{position:absolute;top:50%;transform:translateY(-50%);height:16px;border-radius:8px;background:var(--sky)}
 .bar.now{background:var(--pink)}
-@media(max-width:640px){.axis{grid-template-columns:minmax(0,1fr)}.axis .yrs{grid-column:1}.row .lab{padding-bottom:0}.track{min-height:30px}}
+.ms{position:absolute;top:50%;width:14px;height:14px;margin:-10px 0 0 -10px;border-radius:50%;background:var(--pink);border:3px solid var(--bg);z-index:1}
+.ms span{position:absolute;bottom:calc(100% + 8px);white-space:nowrap;font-size:13px;line-height:1.2;color:var(--ink)}
+.ms.l span{left:-2px}
+.ms.r span{right:-2px}
+@media(max-width:640px){.axis{grid-template-columns:minmax(0,1fr)}.axis .yrs{grid-column:1}.row .lab{padding-bottom:0}.track{min-height:30px}.track.has-ms{min-height:58px}}
 .jobs{display:grid;gap:0}
 .job{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:28px 0;border-top:1px solid var(--line)}
 .job .when{color:var(--sky);font-size:15px}
@@ -314,9 +318,11 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     {t:'Software Development Manager', o:'Frogslayer', when:'Aug 2025 to today', s:2025.6, e:2026.95, now:true,
      d:['Support and mentor developers as they grow into strong engineers and effective consultants','Colleague Contributor of the Month, Oct 2026','2026 "Pull Together" Core Value Award']},
     {t:'Senior Software Developer', o:'Frogslayer', when:'Jun 2023 to Aug 2025', s:2023.45, e:2025.6,
-     d:['Training lead: maintained the curriculum, ran onboarding and supported trainers','Engineering management: helped with resource allocation and developer management','Technical lead: guided developers in designing, building and delivering products','Hiring team: organized recruiting and took part in every stage of hiring','Frogslayer of the Year 2023','Colleague Contributor of the Month, Oct 2023 and Feb 2025','2025 "Take Ownership & Act" Core Value Award']},
+     ms:[{y:2023.75, t:'People manager and training lead, Oct 2023'}],
+     d:['Started people management and became training lead, Oct 2023','Training lead: maintained the curriculum, ran onboarding and supported trainers','Engineering management: helped with resource allocation and developer management','Technical lead: guided developers in designing, building and delivering products','Hiring team: organized recruiting and took part in every stage of hiring','Frogslayer of the Year 2023','Colleague Contributor of the Month, Oct 2023 and Feb 2025','2025 "Take Ownership & Act" Core Value Award']},
     {t:'Associate Software Developer', o:'Frogslayer', when:'Jan 2021 to Jun 2023', s:2021.0, e:2023.45,
-     d:['Technical lead for consulting, design, breakdown, contract estimation and task planning','Onboarded and trained one full-time and three part-time developers','Built products on teams of one to four developers, across multiphase projects','Built an internal cross-platform automated testing framework','Colleague Contributor of the Month, Apr 2021 and Jul 2022']},
+     ms:[{y:2022.25, t:'Became a trainer, Apr 2022'}],
+     d:['Became a trainer, Apr 2022','Technical lead for consulting, design, breakdown, contract estimation and task planning','Onboarded and trained one full-time and three part-time developers','Built products on teams of one to four developers, across multiphase projects','Built an internal cross-platform automated testing framework','Colleague Contributor of the Month, Apr 2021 and Jul 2022']},
     {t:'Junior Software Developer', o:'Frogslayer', when:'Aug 2020 to Jan 2021', s:2020.6, e:2021.0,
      d:['Built automated tests with Selenium and Python','Tracked and reported product bugs in Jira']},
     {t:'Student Technician', o:'Texas A&M College of Engineering IT', when:'Jun 2018 to Nov 2020', s:2018.45, e:2020.9,
@@ -325,7 +331,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   const yrs = []; for (let y = START; y <= END; y += 3) yrs.push(y);
   document.getElementById('axis').innerHTML =
     '<div class="yrs">' + yrs.map(y => '<span>' + y + '</span>').join('') + '</div>' +
-    jobs.map(j => '<div class="row"><div class="lab"><b>' + esc(j.t) + '</b>' + esc(j.o) + '</div><div class="track"><div class="bar' + (j.now ? ' now' : '') + '" style="left:' + pct(j.s) + '%;width:' + (pct(j.e) - pct(j.s)).toFixed(2) + '%"></div></div></div>').join('');
+    jobs.map(j => '<div class="row"><div class="lab"><b>' + esc(j.t) + '</b>' + esc(j.o) + '</div><div class="track' + (j.ms ? ' has-ms' : '') + '"><div class="bar' + (j.now ? ' now' : '') + '" style="left:' + pct(j.s) + '%;width:' + (pct(j.e) - pct(j.s)).toFixed(2) + '%"></div>' +
+      (j.ms || []).map(m => '<div class="ms ' + (pct(m.y) > 55 ? 'r' : 'l') + '" style="left:' + pct(m.y) + '%" role="img" aria-label="' + esc(m.t) + '"><span aria-hidden="true">' + esc(m.t) + '</span></div>').join('') +
+      '</div></div>').join('');
   document.getElementById('jobs').innerHTML = jobs.map(j =>
     '<article class="job"><div><div class="when">' + esc(j.when) + '</div></div><div><h3>' + esc(j.t) + '</h3><div class="org">' + esc(j.o) + '</div><ul>' + j.d.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></div></article>').join('');
 
