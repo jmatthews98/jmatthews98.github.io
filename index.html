@@ -107,6 +107,13 @@ nav .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inlin
 .post p{color:var(--soft);font-size:16px;margin:0}
 .post .go{margin-top:auto;color:var(--pink);font-weight:600;font-size:16px;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
 .post .go:hover{text-decoration:underline}
+.post .pt{color:inherit;text-decoration:none}
+.post .pt:hover{text-decoration:underline}
+.post .acts{margin-top:auto;display:flex;flex-wrap:wrap;gap:6px 22px}
+.post .acts .go{margin-top:0;color:var(--sky);font-weight:500}
+.post .read{color:var(--pink);font-weight:600;font-size:16px;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}
+.post .read:hover{text-decoration:underline}
+.post .read::after{content:" \2192";margin-left:6px}
 .post .go::after{content:" \2197";margin-left:6px}
 @media(max-width:700px){.posts{grid-template-columns:minmax(0,1fr)}}
 
@@ -247,7 +254,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <div class="wrap">
     <h2>Writing</h2>
     <div class="posts" id="posts"></div>
-    <p class="note">These articles are no longer on frogslayer.com, so each link opens its saved copy on the Internet Archive's Wayback Machine.</p>
+    <p class="note">These articles are no longer on frogslayer.com, so each one has its own page here, with a link to its saved copy on the Internet Archive's Wayback Machine.</p>
   </div>
 </section>
 
@@ -336,13 +343,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     '<li' + (a.top ? ' class="top"' : '') + '><div class="y">' + a.y + '</div><div><b>' + esc(a.t) + '</b><span>' + esc(a.n) + '</span></div></li>').join('');
 
   const posts = [
-    {tag:'Leadership', d:'June 24, 2024', t:'First-Time Manager Experience: 3 Tips from a New Manager', u:'https://web.archive.org/web/20240721000306/https://frogslayer.com/blog/first-time-manager-experience-3-tips-from-a-new-manager/'},
-    {tag:'.NET', d:'June 13, 2023', t:'Death to Xamarin: MAUI Rises from the Ashes', u:'https://web.archive.org/web/20230614201446/https://frogslayer.com/blog/death-to-xamarin-maui-rises-from-the-ashes/'},
-    {tag:'Architecture', d:'January 27, 2023', t:'TL;DR: A Quick Run Down on Event Sourcing', u:'https://web.archive.org/web/20230128043921/https://frogslayer.com/blog/tldr-a-quick-run-down-on-event-sourcing/'},
-    {tag:'Engineering', d:'December 8, 2022', t:'Code Optimization: Distinguishing Between Proactive and Premature', u:'https://web.archive.org/web/20221208225706/https://frogslayer.com/blog/code-optimization-distinguishing-between-proactive-and-premature/'}
+    {tag:'Leadership', d:'May 30, 2024', t:'First-Time Manager Experience: 3 Tips from a New Manager', u:'https://web.archive.org/web/20240721000306/https://frogslayer.com/blog/first-time-manager-experience-3-tips-from-a-new-manager/', a:'/articles/first-time-manager-experience-3-tips-from-a-new-manager/'},
+    {tag:'.NET', d:'May 18, 2023', t:'Death to Xamarin: MAUI Rises from the Ashes', u:'https://web.archive.org/web/20230614201446/https://frogslayer.com/blog/death-to-xamarin-maui-rises-from-the-ashes/', a:'/articles/death-to-xamarin-maui-rises-from-the-ashes/'},
+    {tag:'Architecture', d:'December 15, 2022', t:'TL;DR: A Quick Run Down on Event Sourcing', u:'https://web.archive.org/web/20230128043921/https://frogslayer.com/blog/tldr-a-quick-run-down-on-event-sourcing/', a:'/articles/tldr-a-quick-run-down-on-event-sourcing/'},
+    {tag:'Engineering', d:'December 8, 2022', t:'Code Optimization: Distinguishing Between Proactive and Premature', u:'https://web.archive.org/web/20221208225706/https://frogslayer.com/blog/code-optimization-distinguishing-between-proactive-and-premature/', a:'/articles/code-optimization-distinguishing-between-proactive-and-premature/'}
   ];
   document.getElementById('posts').innerHTML = posts.map(p =>
-    '<article class="post"><div class="tag">' + esc(p.tag) + ' · ' + esc(p.d) + '</div><h3>' + esc(p.t) + '</h3><p>Written for the Frogslayer blog</p><a class="go" href="' + esc(p.u) + '" target="_blank" rel="noopener">Read on the Web Archive</a></article>').join('');
+    '<article class="post"><div class="tag">' + esc(p.tag) + ' · ' + esc(p.d) + '</div><h3><a class="pt" href="' + esc(p.a) + '">' + esc(p.t) + '</a></h3><p>Written for the Frogslayer blog</p><div class="acts"><a class="read" href="' + esc(p.a) + '">Read the article</a><a class="go" href="' + esc(p.u) + '" target="_blank" rel="noopener">Web Archive copy</a></div></article>').join('');
 
   const chips = [['C#',1],['Engineering management',1],['Technical leadership',1],['.NET',0],['Blazor',0],['.NET MAUI',0],['Xamarin',0],['Angular',0],['Node.js',0],['Go',0],['PostgreSQL',0],['GraphQL',0],['Python',0],['Selenium',0],['Appium',0],['Postman',0],['Jira',0]];
   document.getElementById('chips').innerHTML = chips.map(c => '<span' + (c[1] ? ' class="k"' : '') + '>' + esc(c[0]) + '</span>').join('');
