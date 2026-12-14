@@ -332,19 +332,19 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     '<article class="job"><div><div class="when">' + esc(j.when) + '</div></div><div><h3>' + esc(j.t) + '</h3><div class="org">' + esc(j.o) + '</div><ul>' + j.d.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></div></article>').join('');
 
   const awards = [
-    {y:2026, t:'"Pull Together" Core Value Award', n:'Frogslayer', top:1, u:'https://frogslayer.com/careers/',
+    {y:2026, t:'"Pull Together" Core Value Award', top:1, u:'https://frogslayer.com/careers/#:~:text=We%20win%20as%20a%20team',
      v:'We win as a team. We ask for help, offer help, and leave ego at the door. No a-holes, no internal politics, no B.S.'},
     {y:2026, t:'Colleague Contributor of the Month', n:'October, as Software Development Manager'},
-    {y:2025, t:'"Take Ownership & Act" Core Value Award', n:'Frogslayer', top:1, u:'https://frogslayer.com/careers/',
+    {y:2025, t:'"Take Ownership & Act" Core Value Award', top:1, u:'https://frogslayer.com/careers/#:~:text=We%20step%20up%2C%20show%20initiative',
      v:'We step up, show initiative, and follow through. We own every outcome. No excuses, no blame, just results.'},
     {y:2025, t:'Colleague Contributor of the Month', n:'February, as Senior Software Developer'},
-    {y:2023, t:'Frogslayer of the Year', n:'Frogslayer', top:1},
+    {y:2023, t:'Frogslayer of the Year', top:1},
     {y:2023, t:'Colleague Contributor of the Month', n:'October, as Senior Software Developer'},
     {y:2022, t:'Colleague Contributor of the Month', n:'July, as Associate Software Developer'},
     {y:2021, t:'Colleague Contributor of the Month', n:'April, as Associate Software Developer'}
   ];
   document.getElementById('awards').innerHTML = awards.map(a =>
-    '<li' + (a.top ? ' class="top"' : '') + '><div class="y">' + a.y + '</div><div><b>' + (a.u ? '<a href="' + esc(a.u) + '">' + esc(a.t) + '</a>' : esc(a.t)) + '</b><span>' + esc(a.n) + '</span>' + (a.v ? '<p class="v">“' + esc(a.v) + '”</p>' : '') + '</div></li>').join('');
+    '<li' + (a.top ? ' class="top"' : '') + '><div class="y">' + a.y + '</div><div><b>' + (a.u ? '<a href="' + esc(a.u) + '">' + esc(a.t) + '</a>' : esc(a.t)) + '</b>' + (a.n ? '<span>' + esc(a.n) + '</span>' : '') + (a.v ? '<p class="v">“' + esc(a.v) + '”</p>' : '') + '</div></li>').join('');
 
   const posts = [
     {tag:'Leadership', d:'May 30, 2024', t:'First-Time Manager Experience: 3 Tips from a New Manager', u:'https://web.archive.org/web/20240721000306/https://frogslayer.com/blog/first-time-manager-experience-3-tips-from-a-new-manager/', a:'/articles/first-time-manager-experience-3-tips-from-a-new-manager/'},
